@@ -1,0 +1,67 @@
+{
+  "calendar": {
+    "first_session": "2011-01-03",
+    "last_mature_10d_session": "2026-07-21",
+    "n_universe_tickers": 613,
+    "n_total_stock_days": 2111050
+  },
+  "purge_sessions": 11,
+  "purge_rule": "11 trading sessions (primary horizon 10d + 1) removed between train_end and val_start, and between val_end and test_start. Auxiliary horizons: Age-Banded TabM uses 5d in the main evaluation (and supports optional 21d); GRU Set Attention uses 5d and 21d with the final 11 sessions of every train and validation split masked out on 21d labels (11 purge + 11 mask = 22 sessions > 21d, zero boundary leakage).",
+  "folds": [
+    {
+      "fold_id": "F22",
+      "year": "2022",
+      "role": "development",
+      "train_start": "2011-01-03",
+      "train_end": "2020-11-30",
+      "val_start": "2020-12-16",
+      "val_end": "2021-12-15",
+      "test_start": "2022-01-03",
+      "test_end": "2022-12-30"
+    },
+    {
+      "fold_id": "F23",
+      "year": "2023",
+      "role": "held_out",
+      "train_start": "2011-01-03",
+      "train_end": "2021-11-29",
+      "val_start": "2021-12-15",
+      "val_end": "2022-12-14",
+      "test_start": "2023-01-03",
+      "test_end": "2023-12-29"
+    },
+    {
+      "fold_id": "F24",
+      "year": "2024",
+      "role": "development",
+      "train_start": "2011-01-03",
+      "train_end": "2022-11-25",
+      "val_start": "2022-12-13",
+      "val_end": "2023-12-13",
+      "test_start": "2024-01-02",
+      "test_end": "2024-12-31"
+    },
+    {
+      "fold_id": "F25",
+      "year": "2025",
+      "role": "held_out",
+      "train_start": "2011-01-03",
+      "train_end": "2023-11-28",
+      "val_start": "2023-12-14",
+      "val_end": "2024-12-13",
+      "test_start": "2025-01-02",
+      "test_end": "2025-12-31"
+    },
+    {
+      "fold_id": "F26",
+      "year": "2026 H1",
+      "role": "held_out",
+      "train_start": "2011-01-03",
+      "train_end": "2024-11-25",
+      "val_start": "2024-12-12",
+      "val_end": "2025-12-15",
+      "test_start": "2026-01-02",
+      "test_end": "2026-07-21"
+    }
+  ]
+}

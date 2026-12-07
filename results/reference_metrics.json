@@ -1,0 +1,1012 @@
+{
+  "n_matched_rows": 661149,
+  "n_matched_dates": 1140,
+  "date_range": [
+    "2022-01-03",
+    "2026-07-21"
+  ],
+  "hac_lag": 9,
+  "ensemble_pairwise_heldout_rank_corr": {
+    "tabm_10d__vs__cluster_cnn_attention_10d": 0.1036,
+    "tabm_10d__vs__gru_set_attention_10d": 0.089,
+    "cluster_cnn_attention_10d__vs__gru_set_attention_10d": 0.2216
+  },
+  "models": {
+    "momentum_12_1": {
+      "label": "12-Mo Momentum",
+      "splits": {
+        "all_2022_2026": {
+          "n_dates": 1140,
+          "mean_stocks_per_day": 580.0,
+          "ic_mean": 0.02327,
+          "ic_se_hac": 0.01332,
+          "top20_prec": 0.24229,
+          "bot20_prec": 0.24042,
+          "top20_auc": 0.50883,
+          "bot20_auc": 0.51475,
+          "spread_demeaned": 0.003156,
+          "spread_demeaned_se_hac": 0.002253,
+          "spread_raw": 0.003535,
+          "spread_raw_se_hac": 0.002369
+        },
+        "dev_2022_2024": {
+          "n_dates": 503,
+          "mean_stocks_per_day": 576.2,
+          "ic_mean": 0.03974,
+          "ic_se_hac": 0.01828,
+          "top20_prec": 0.24384,
+          "bot20_prec": 0.24578,
+          "top20_auc": 0.51661,
+          "bot20_auc": 0.52351,
+          "spread_demeaned": 0.005622,
+          "spread_demeaned_se_hac": 0.002906,
+          "spread_raw": 0.006179,
+          "spread_raw_se_hac": 0.003064
+        },
+        "heldout_2023_2025_2026": {
+          "n_dates": 637,
+          "mean_stocks_per_day": 583.0,
+          "ic_mean": 0.01027,
+          "ic_se_hac": 0.01796,
+          "top20_prec": 0.24106,
+          "bot20_prec": 0.23619,
+          "top20_auc": 0.50269,
+          "bot20_auc": 0.50782,
+          "spread_demeaned": 0.001208,
+          "spread_demeaned_se_hac": 0.003176,
+          "spread_raw": 0.001447,
+          "spread_raw_se_hac": 0.003334
+        }
+      },
+      "by_fold": {
+        "F22": {
+          "n_dates": 251,
+          "mean_stocks_per_day": 569.6,
+          "ic_mean": 0.01715,
+          "ic_se_hac": 0.02968,
+          "top20_prec": 0.22722,
+          "bot20_prec": 0.24347,
+          "top20_auc": 0.49714,
+          "bot20_auc": 0.51813,
+          "spread_demeaned": 0.002016,
+          "spread_demeaned_se_hac": 0.004775,
+          "spread_raw": 0.002094,
+          "spread_raw_se_hac": 0.005045
+        },
+        "F23": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 577.1,
+          "ic_mean": -0.00287,
+          "ic_se_hac": 0.02923,
+          "top20_prec": 0.22058,
+          "bot20_prec": 0.22948,
+          "top20_auc": 0.48711,
+          "bot20_auc": 0.50869,
+          "spread_demeaned": -0.002346,
+          "spread_demeaned_se_hac": 0.004082,
+          "spread_raw": -0.002946,
+          "spread_raw_se_hac": 0.004353
+        },
+        "F24": {
+          "n_dates": 252,
+          "mean_stocks_per_day": 582.7,
+          "ic_mean": 0.06224,
+          "ic_se_hac": 0.02302,
+          "top20_prec": 0.26039,
+          "bot20_prec": 0.24808,
+          "top20_auc": 0.53601,
+          "bot20_auc": 0.52888,
+          "spread_demeaned": 0.009214,
+          "spread_demeaned_se_hac": 0.003567,
+          "spread_raw": 0.010247,
+          "spread_raw_se_hac": 0.003718
+        },
+        "F25": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 586.6,
+          "ic_mean": 0.00418,
+          "ic_se_hac": 0.02623,
+          "top20_prec": 0.24199,
+          "bot20_prec": 0.23124,
+          "top20_auc": 0.50287,
+          "bot20_auc": 0.50312,
+          "spread_demeaned": 0.000349,
+          "spread_demeaned_se_hac": 0.004432,
+          "spread_raw": 0.000845,
+          "spread_raw_se_hac": 0.004548
+        },
+        "F26": {
+          "n_dates": 137,
+          "mean_stocks_per_day": 586.9,
+          "ic_mean": 0.04535,
+          "ic_se_hac": 0.04127,
+          "top20_prec": 0.27675,
+          "bot20_prec": 0.25745,
+          "top20_auc": 0.53079,
+          "bot20_auc": 0.51481,
+          "spread_demeaned": 0.009261,
+          "spread_demeaned_se_hac": 0.009427,
+          "spread_raw": 0.010562,
+          "spread_raw_se_hac": 0.009879
+        }
+      },
+      "seed_dispersion": {
+        "F22": {
+          "n_seeds": 1,
+          "seed_ic_mean": 0.01715,
+          "seed_ic_std": 0.0
+        },
+        "F23": {
+          "n_seeds": 1,
+          "seed_ic_mean": -0.00287,
+          "seed_ic_std": 0.0
+        },
+        "F24": {
+          "n_seeds": 1,
+          "seed_ic_mean": 0.06224,
+          "seed_ic_std": 0.0
+        },
+        "F25": {
+          "n_seeds": 1,
+          "seed_ic_mean": 0.00418,
+          "seed_ic_std": 0.0
+        },
+        "F26": {
+          "n_seeds": 1,
+          "seed_ic_mean": 0.04535,
+          "seed_ic_std": 0.0
+        }
+      }
+    },
+    "linear_10d": {
+      "label": "Linear (PyTorch)",
+      "splits": {
+        "all_2022_2026": {
+          "n_dates": 1140,
+          "mean_stocks_per_day": 580.0,
+          "ic_mean": 0.02611,
+          "ic_se_hac": 0.00572,
+          "top20_prec": 0.21517,
+          "bot20_prec": 0.21429,
+          "top20_auc": 0.51263,
+          "bot20_auc": 0.51267,
+          "spread_demeaned": 0.00439,
+          "spread_demeaned_se_hac": 0.000916,
+          "spread_raw": 0.004654,
+          "spread_raw_se_hac": 0.000937
+        },
+        "dev_2022_2024": {
+          "n_dates": 503,
+          "mean_stocks_per_day": 576.2,
+          "ic_mean": 0.02071,
+          "ic_se_hac": 0.00853,
+          "top20_prec": 0.2105,
+          "bot20_prec": 0.21544,
+          "top20_auc": 0.50659,
+          "bot20_auc": 0.51324,
+          "spread_demeaned": 0.002861,
+          "spread_demeaned_se_hac": 0.001337,
+          "spread_raw": 0.00293,
+          "spread_raw_se_hac": 0.001368
+        },
+        "heldout_2023_2025_2026": {
+          "n_dates": 637,
+          "mean_stocks_per_day": 583.0,
+          "ic_mean": 0.03037,
+          "ic_se_hac": 0.00766,
+          "top20_prec": 0.21886,
+          "bot20_prec": 0.21339,
+          "top20_auc": 0.5174,
+          "bot20_auc": 0.51222,
+          "spread_demeaned": 0.005597,
+          "spread_demeaned_se_hac": 0.001234,
+          "spread_raw": 0.006015,
+          "spread_raw_se_hac": 0.001258
+        }
+      },
+      "by_fold": {
+        "F22": {
+          "n_dates": 251,
+          "mean_stocks_per_day": 569.6,
+          "ic_mean": 0.02714,
+          "ic_se_hac": 0.01245,
+          "top20_prec": 0.21163,
+          "bot20_prec": 0.22098,
+          "top20_auc": 0.50453,
+          "bot20_auc": 0.52247,
+          "spread_demeaned": 0.003581,
+          "spread_demeaned_se_hac": 0.002004,
+          "spread_raw": 0.003742,
+          "spread_raw_se_hac": 0.002038
+        },
+        "F23": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 577.1,
+          "ic_mean": 0.02926,
+          "ic_se_hac": 0.01361,
+          "top20_prec": 0.22736,
+          "bot20_prec": 0.20332,
+          "top20_auc": 0.52731,
+          "bot20_auc": 0.50237,
+          "spread_demeaned": 0.005387,
+          "spread_demeaned_se_hac": 0.002105,
+          "spread_raw": 0.006183,
+          "spread_raw_se_hac": 0.00216
+        },
+        "F24": {
+          "n_dates": 252,
+          "mean_stocks_per_day": 582.7,
+          "ic_mean": 0.0143,
+          "ic_se_hac": 0.01154,
+          "top20_prec": 0.20937,
+          "bot20_prec": 0.20992,
+          "top20_auc": 0.50864,
+          "bot20_auc": 0.50404,
+          "spread_demeaned": 0.002144,
+          "spread_demeaned_se_hac": 0.001766,
+          "spread_raw": 0.002122,
+          "spread_raw_se_hac": 0.001817
+        },
+        "F25": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 586.6,
+          "ic_mean": 0.04057,
+          "ic_se_hac": 0.01079,
+          "top20_prec": 0.21832,
+          "bot20_prec": 0.22188,
+          "top20_auc": 0.516,
+          "bot20_auc": 0.52116,
+          "spread_demeaned": 0.00731,
+          "spread_demeaned_se_hac": 0.0017,
+          "spread_raw": 0.007475,
+          "spread_raw_se_hac": 0.001711
+        },
+        "F26": {
+          "n_dates": 137,
+          "mean_stocks_per_day": 586.9,
+          "ic_mean": 0.0138,
+          "ic_se_hac": 0.014,
+          "top20_prec": 0.20435,
+          "bot20_prec": 0.21628,
+          "top20_auc": 0.50187,
+          "bot20_auc": 0.51387,
+          "spread_demeaned": 0.002857,
+          "spread_demeaned_se_hac": 0.002553,
+          "spread_raw": 0.003047,
+          "spread_raw_se_hac": 0.002606
+        }
+      },
+      "seed_dispersion": {
+        "F22": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.02313,
+          "seed_ic_std": 0.00276
+        },
+        "F23": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.02447,
+          "seed_ic_std": 0.01033
+        },
+        "F24": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.01154,
+          "seed_ic_std": 0.00461
+        },
+        "F25": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.03395,
+          "seed_ic_std": 0.0047
+        },
+        "F26": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.01201,
+          "seed_ic_std": 0.00661
+        }
+      }
+    },
+    "basic_mlp_10d": {
+      "label": "Basic MLP (32/16/8)",
+      "splits": {
+        "all_2022_2026": {
+          "n_dates": 1140,
+          "mean_stocks_per_day": 580.0,
+          "ic_mean": -0.00224,
+          "ic_se_hac": 0.00356,
+          "top20_prec": 0.19443,
+          "bot20_prec": 0.20803,
+          "top20_auc": 0.49032,
+          "bot20_auc": 0.50611,
+          "spread_demeaned": -0.001109,
+          "spread_demeaned_se_hac": 0.000606,
+          "spread_raw": -0.001357,
+          "spread_raw_se_hac": 0.00064
+        },
+        "dev_2022_2024": {
+          "n_dates": 503,
+          "mean_stocks_per_day": 576.2,
+          "ic_mean": 0.00528,
+          "ic_se_hac": 0.00621,
+          "top20_prec": 0.19627,
+          "bot20_prec": 0.2146,
+          "top20_auc": 0.49213,
+          "bot20_auc": 0.51143,
+          "spread_demeaned": -0.000178,
+          "spread_demeaned_se_hac": 0.000998,
+          "spread_raw": -0.000493,
+          "spread_raw_se_hac": 0.001037
+        },
+        "heldout_2023_2025_2026": {
+          "n_dates": 637,
+          "mean_stocks_per_day": 583.0,
+          "ic_mean": -0.00817,
+          "ic_se_hac": 0.00388,
+          "top20_prec": 0.19296,
+          "bot20_prec": 0.20284,
+          "top20_auc": 0.4889,
+          "bot20_auc": 0.5019,
+          "spread_demeaned": -0.001843,
+          "spread_demeaned_se_hac": 0.000727,
+          "spread_raw": -0.002039,
+          "spread_raw_se_hac": 0.000781
+        }
+      },
+      "by_fold": {
+        "F22": {
+          "n_dates": 251,
+          "mean_stocks_per_day": 569.6,
+          "ic_mean": 0.00871,
+          "ic_se_hac": 0.00897,
+          "top20_prec": 0.19516,
+          "bot20_prec": 0.21379,
+          "top20_auc": 0.4917,
+          "bot20_auc": 0.51472,
+          "spread_demeaned": 0.00024,
+          "spread_demeaned_se_hac": 0.001459,
+          "spread_raw": 0.00011,
+          "spread_raw_se_hac": 0.001495
+        },
+        "F23": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 577.1,
+          "ic_mean": -0.00909,
+          "ic_se_hac": 0.00486,
+          "top20_prec": 0.19554,
+          "bot20_prec": 0.19569,
+          "top20_auc": 0.4988,
+          "bot20_auc": 0.49293,
+          "spread_demeaned": -0.001326,
+          "spread_demeaned_se_hac": 0.000613,
+          "spread_raw": -0.0013,
+          "spread_raw_se_hac": 0.000662
+        },
+        "F24": {
+          "n_dates": 252,
+          "mean_stocks_per_day": 582.7,
+          "ic_mean": 0.00186,
+          "ic_se_hac": 0.00854,
+          "top20_prec": 0.19738,
+          "bot20_prec": 0.2154,
+          "top20_auc": 0.49256,
+          "bot20_auc": 0.50815,
+          "spread_demeaned": -0.000595,
+          "spread_demeaned_se_hac": 0.001363,
+          "spread_raw": -0.001094,
+          "spread_raw_se_hac": 0.001436
+        },
+        "F25": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 586.6,
+          "ic_mean": -0.00869,
+          "ic_se_hac": 0.00767,
+          "top20_prec": 0.19124,
+          "bot20_prec": 0.20274,
+          "top20_auc": 0.4841,
+          "bot20_auc": 0.504,
+          "spread_demeaned": -0.001944,
+          "spread_demeaned_se_hac": 0.001425,
+          "spread_raw": -0.002203,
+          "spread_raw_se_hac": 0.00149
+        },
+        "F26": {
+          "n_dates": 137,
+          "mean_stocks_per_day": 586.9,
+          "ic_mean": -0.00555,
+          "ic_se_hac": 0.00714,
+          "top20_prec": 0.19142,
+          "bot20_prec": 0.21606,
+          "top20_auc": 0.47958,
+          "bot20_auc": 0.51445,
+          "spread_demeaned": -0.002602,
+          "spread_demeaned_se_hac": 0.001839,
+          "spread_raw": -0.00309,
+          "spread_raw_se_hac": 0.002051
+        }
+      },
+      "seed_dispersion": {
+        "F22": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.00447,
+          "seed_ic_std": 0.00138
+        },
+        "F23": {
+          "n_seeds": 3,
+          "seed_ic_mean": -0.00628,
+          "seed_ic_std": 0.00236
+        },
+        "F24": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.00106,
+          "seed_ic_std": 0.00777
+        },
+        "F25": {
+          "n_seeds": 3,
+          "seed_ic_mean": -0.00581,
+          "seed_ic_std": 0.01353
+        },
+        "F26": {
+          "n_seeds": 3,
+          "seed_ic_mean": -0.00312,
+          "seed_ic_std": 0.01504
+        }
+      }
+    },
+    "tabm_10d": {
+      "label": "Age-Banded TabM",
+      "splits": {
+        "all_2022_2026": {
+          "n_dates": 1140,
+          "mean_stocks_per_day": 580.0,
+          "ic_mean": 0.01732,
+          "ic_se_hac": 0.00499,
+          "top20_prec": 0.22854,
+          "bot20_prec": 0.22219,
+          "top20_auc": 0.5114,
+          "bot20_auc": 0.50523,
+          "spread_demeaned": 0.003041,
+          "spread_demeaned_se_hac": 0.000856,
+          "spread_raw": 0.002895,
+          "spread_raw_se_hac": 0.000905
+        },
+        "dev_2022_2024": {
+          "n_dates": 503,
+          "mean_stocks_per_day": 576.2,
+          "ic_mean": 0.01519,
+          "ic_se_hac": 0.00698,
+          "top20_prec": 0.22134,
+          "bot20_prec": 0.2245,
+          "top20_auc": 0.505,
+          "bot20_auc": 0.50816,
+          "spread_demeaned": 0.002027,
+          "spread_demeaned_se_hac": 0.001069,
+          "spread_raw": 0.001806,
+          "spread_raw_se_hac": 0.001158
+        },
+        "heldout_2023_2025_2026": {
+          "n_dates": 637,
+          "mean_stocks_per_day": 583.0,
+          "ic_mean": 0.01899,
+          "ic_se_hac": 0.00686,
+          "top20_prec": 0.23422,
+          "bot20_prec": 0.22036,
+          "top20_auc": 0.51646,
+          "bot20_auc": 0.50292,
+          "spread_demeaned": 0.003842,
+          "spread_demeaned_se_hac": 0.001254,
+          "spread_raw": 0.003754,
+          "spread_raw_se_hac": 0.001302
+        }
+      },
+      "by_fold": {
+        "F22": {
+          "n_dates": 251,
+          "mean_stocks_per_day": 569.6,
+          "ic_mean": 0.01675,
+          "ic_se_hac": 0.01041,
+          "top20_prec": 0.22009,
+          "bot20_prec": 0.22861,
+          "top20_auc": 0.50576,
+          "bot20_auc": 0.51138,
+          "spread_demeaned": 0.002454,
+          "spread_demeaned_se_hac": 0.00174,
+          "spread_raw": 0.002576,
+          "spread_raw_se_hac": 0.001866
+        },
+        "F23": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 577.1,
+          "ic_mean": 0.01036,
+          "ic_se_hac": 0.01087,
+          "top20_prec": 0.23827,
+          "bot20_prec": 0.2026,
+          "top20_auc": 0.52041,
+          "bot20_auc": 0.48978,
+          "spread_demeaned": 0.002013,
+          "spread_demeaned_se_hac": 0.0017,
+          "spread_raw": 0.002452,
+          "spread_raw_se_hac": 0.001772
+        },
+        "F24": {
+          "n_dates": 252,
+          "mean_stocks_per_day": 582.7,
+          "ic_mean": 0.01364,
+          "ic_se_hac": 0.00921,
+          "top20_prec": 0.22258,
+          "bot20_prec": 0.2204,
+          "top20_auc": 0.50424,
+          "bot20_auc": 0.50495,
+          "spread_demeaned": 0.001603,
+          "spread_demeaned_se_hac": 0.00121,
+          "spread_raw": 0.001038,
+          "spread_raw_se_hac": 0.001325
+        },
+        "F25": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 586.6,
+          "ic_mean": 0.02907,
+          "ic_se_hac": 0.01039,
+          "top20_prec": 0.22825,
+          "bot20_prec": 0.231,
+          "top20_auc": 0.51142,
+          "bot20_auc": 0.51661,
+          "spread_demeaned": 0.005626,
+          "spread_demeaned_se_hac": 0.001733,
+          "spread_raw": 0.00516,
+          "spread_raw_se_hac": 0.001852
+        },
+        "F26": {
+          "n_dates": 137,
+          "mean_stocks_per_day": 586.9,
+          "ic_mean": 0.01636,
+          "ic_se_hac": 0.01615,
+          "top20_prec": 0.23774,
+          "bot20_prec": 0.23335,
+          "top20_auc": 0.51847,
+          "bot20_auc": 0.5019,
+          "spread_demeaned": 0.003923,
+          "spread_demeaned_se_hac": 0.003685,
+          "spread_raw": 0.003566,
+          "spread_raw_se_hac": 0.003811
+        }
+      },
+      "seed_dispersion": {
+        "F22": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.01385,
+          "seed_ic_std": 0.01059
+        },
+        "F23": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.00866,
+          "seed_ic_std": 0.01078
+        },
+        "F24": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.01123,
+          "seed_ic_std": 0.00559
+        },
+        "F25": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.02465,
+          "seed_ic_std": 0.00484
+        },
+        "F26": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.01474,
+          "seed_ic_std": 0.00512
+        }
+      }
+    },
+    "cluster_cnn_attention_10d": {
+      "label": "1D-CNN Cluster Attn",
+      "splits": {
+        "all_2022_2026": {
+          "n_dates": 1140,
+          "mean_stocks_per_day": 580.0,
+          "ic_mean": 0.03083,
+          "ic_se_hac": 0.00745,
+          "top20_prec": 0.24397,
+          "bot20_prec": 0.21023,
+          "top20_auc": 0.53771,
+          "bot20_auc": 0.49507,
+          "spread_demeaned": 0.005749,
+          "spread_demeaned_se_hac": 0.001284,
+          "spread_raw": 0.00616,
+          "spread_raw_se_hac": 0.00134
+        },
+        "dev_2022_2024": {
+          "n_dates": 503,
+          "mean_stocks_per_day": 576.2,
+          "ic_mean": 0.02749,
+          "ic_se_hac": 0.01008,
+          "top20_prec": 0.24109,
+          "bot20_prec": 0.20998,
+          "top20_auc": 0.53364,
+          "bot20_auc": 0.49457,
+          "spread_demeaned": 0.00473,
+          "spread_demeaned_se_hac": 0.001645,
+          "spread_raw": 0.005247,
+          "spread_raw_se_hac": 0.001696
+        },
+        "heldout_2023_2025_2026": {
+          "n_dates": 637,
+          "mean_stocks_per_day": 583.0,
+          "ic_mean": 0.03346,
+          "ic_se_hac": 0.01063,
+          "top20_prec": 0.24624,
+          "bot20_prec": 0.21043,
+          "top20_auc": 0.54093,
+          "bot20_auc": 0.49546,
+          "spread_demeaned": 0.006554,
+          "spread_demeaned_se_hac": 0.001878,
+          "spread_raw": 0.006881,
+          "spread_raw_se_hac": 0.00197
+        }
+      },
+      "by_fold": {
+        "F22": {
+          "n_dates": 251,
+          "mean_stocks_per_day": 569.6,
+          "ic_mean": 0.02634,
+          "ic_se_hac": 0.01812,
+          "top20_prec": 0.24054,
+          "bot20_prec": 0.21221,
+          "top20_auc": 0.53051,
+          "bot20_auc": 0.49678,
+          "spread_demeaned": 0.004032,
+          "spread_demeaned_se_hac": 0.002975,
+          "spread_raw": 0.004271,
+          "spread_raw_se_hac": 0.003053
+        },
+        "F23": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 577.1,
+          "ic_mean": 0.0239,
+          "ic_se_hac": 0.01575,
+          "top20_prec": 0.25146,
+          "bot20_prec": 0.20356,
+          "top20_auc": 0.53971,
+          "bot20_auc": 0.48666,
+          "spread_demeaned": 0.004667,
+          "spread_demeaned_se_hac": 0.00231,
+          "spread_raw": 0.00529,
+          "spread_raw_se_hac": 0.002482
+        },
+        "F24": {
+          "n_dates": 252,
+          "mean_stocks_per_day": 582.7,
+          "ic_mean": 0.02864,
+          "ic_se_hac": 0.00877,
+          "top20_prec": 0.24163,
+          "bot20_prec": 0.20776,
+          "top20_auc": 0.53674,
+          "bot20_auc": 0.49237,
+          "spread_demeaned": 0.005425,
+          "spread_demeaned_se_hac": 0.001382,
+          "spread_raw": 0.006219,
+          "spread_raw_se_hac": 0.001443
+        },
+        "F25": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 586.6,
+          "ic_mean": 0.02666,
+          "ic_se_hac": 0.01832,
+          "top20_prec": 0.23422,
+          "bot20_prec": 0.20531,
+          "top20_auc": 0.53556,
+          "bot20_auc": 0.49454,
+          "spread_demeaned": 0.005441,
+          "spread_demeaned_se_hac": 0.003158,
+          "spread_raw": 0.005822,
+          "spread_raw_se_hac": 0.003318
+        },
+        "F26": {
+          "n_dates": 137,
+          "mean_stocks_per_day": 586.9,
+          "ic_mean": 0.06331,
+          "ic_se_hac": 0.0201,
+          "top20_prec": 0.25866,
+          "bot20_prec": 0.23233,
+          "top20_auc": 0.55298,
+          "bot20_auc": 0.5132,
+          "spread_demeaned": 0.012027,
+          "spread_demeaned_se_hac": 0.004664,
+          "spread_raw": 0.011717,
+          "spread_raw_se_hac": 0.004873
+        }
+      },
+      "seed_dispersion": {
+        "F22": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.02434,
+          "seed_ic_std": 0.00102
+        },
+        "F23": {
+          "n_seeds": 5,
+          "seed_ic_mean": 0.02252,
+          "seed_ic_std": 0.00349
+        },
+        "F24": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.02694,
+          "seed_ic_std": 0.00574
+        },
+        "F25": {
+          "n_seeds": 5,
+          "seed_ic_mean": 0.0256,
+          "seed_ic_std": 0.00421
+        },
+        "F26": {
+          "n_seeds": 5,
+          "seed_ic_mean": 0.05961,
+          "seed_ic_std": 0.00756
+        }
+      }
+    },
+    "gru_set_attention_10d": {
+      "label": "GRU Set Attention",
+      "splits": {
+        "all_2022_2026": {
+          "n_dates": 1140,
+          "mean_stocks_per_day": 580.0,
+          "ic_mean": 0.02949,
+          "ic_se_hac": 0.00693,
+          "top20_prec": 0.24404,
+          "bot20_prec": 0.22975,
+          "top20_auc": 0.52263,
+          "bot20_auc": 0.50726,
+          "spread_demeaned": 0.004444,
+          "spread_demeaned_se_hac": 0.001289,
+          "spread_raw": 0.004466,
+          "spread_raw_se_hac": 0.001333
+        },
+        "dev_2022_2024": {
+          "n_dates": 503,
+          "mean_stocks_per_day": 576.2,
+          "ic_mean": 0.02823,
+          "ic_se_hac": 0.01013,
+          "top20_prec": 0.23982,
+          "bot20_prec": 0.22878,
+          "top20_auc": 0.52403,
+          "bot20_auc": 0.50508,
+          "spread_demeaned": 0.00413,
+          "spread_demeaned_se_hac": 0.001787,
+          "spread_raw": 0.004155,
+          "spread_raw_se_hac": 0.001912
+        },
+        "heldout_2023_2025_2026": {
+          "n_dates": 637,
+          "mean_stocks_per_day": 583.0,
+          "ic_mean": 0.03048,
+          "ic_se_hac": 0.00943,
+          "top20_prec": 0.24737,
+          "bot20_prec": 0.23051,
+          "top20_auc": 0.52152,
+          "bot20_auc": 0.50898,
+          "spread_demeaned": 0.004692,
+          "spread_demeaned_se_hac": 0.001814,
+          "spread_raw": 0.004711,
+          "spread_raw_se_hac": 0.001832
+        }
+      },
+      "by_fold": {
+        "F22": {
+          "n_dates": 251,
+          "mean_stocks_per_day": 569.6,
+          "ic_mean": 0.02483,
+          "ic_se_hac": 0.01591,
+          "top20_prec": 0.23922,
+          "bot20_prec": 0.22716,
+          "top20_auc": 0.52374,
+          "bot20_auc": 0.50259,
+          "spread_demeaned": 0.003498,
+          "spread_demeaned_se_hac": 0.002973,
+          "spread_raw": 0.003685,
+          "spread_raw_se_hac": 0.003176
+        },
+        "F23": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 577.1,
+          "ic_mean": 0.02994,
+          "ic_se_hac": 0.01167,
+          "top20_prec": 0.2438,
+          "bot20_prec": 0.22798,
+          "top20_auc": 0.52423,
+          "bot20_auc": 0.50754,
+          "spread_demeaned": 0.0041,
+          "spread_demeaned_se_hac": 0.001871,
+          "spread_raw": 0.004352,
+          "spread_raw_se_hac": 0.002005
+        },
+        "F24": {
+          "n_dates": 252,
+          "mean_stocks_per_day": 582.7,
+          "ic_mean": 0.03162,
+          "ic_se_hac": 0.01198,
+          "top20_prec": 0.24041,
+          "bot20_prec": 0.23039,
+          "top20_auc": 0.52432,
+          "bot20_auc": 0.50756,
+          "spread_demeaned": 0.00476,
+          "spread_demeaned_se_hac": 0.001889,
+          "spread_raw": 0.004622,
+          "spread_raw_se_hac": 0.002038
+        },
+        "F25": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 586.6,
+          "ic_mean": 0.03935,
+          "ic_se_hac": 0.01814,
+          "top20_prec": 0.26088,
+          "bot20_prec": 0.22649,
+          "top20_auc": 0.52884,
+          "bot20_auc": 0.51103,
+          "spread_demeaned": 0.007364,
+          "spread_demeaned_se_hac": 0.003297,
+          "spread_raw": 0.007274,
+          "spread_raw_se_hac": 0.003227
+        },
+        "F26": {
+          "n_dates": 137,
+          "mean_stocks_per_day": 586.9,
+          "ic_mean": 0.01526,
+          "ic_se_hac": 0.01846,
+          "top20_prec": 0.22922,
+          "bot20_prec": 0.24246,
+          "top20_auc": 0.50325,
+          "bot20_auc": 0.50785,
+          "spread_demeaned": 0.000896,
+          "spread_demeaned_se_hac": 0.004594,
+          "spread_raw": 0.000691,
+          "spread_raw_se_hac": 0.004729
+        }
+      },
+      "seed_dispersion": {
+        "F22": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.01927,
+          "seed_ic_std": 0.00478
+        },
+        "F23": {
+          "n_seeds": 5,
+          "seed_ic_mean": 0.0216,
+          "seed_ic_std": 0.00951
+        },
+        "F24": {
+          "n_seeds": 3,
+          "seed_ic_mean": 0.02452,
+          "seed_ic_std": 0.00778
+        },
+        "F25": {
+          "n_seeds": 5,
+          "seed_ic_mean": 0.03195,
+          "seed_ic_std": 0.00781
+        },
+        "F26": {
+          "n_seeds": 5,
+          "seed_ic_mean": 0.01051,
+          "seed_ic_std": 0.01604
+        }
+      }
+    },
+    "neural_ensemble_10d": {
+      "label": "3-Model Neural Ensemble",
+      "splits": {
+        "all_2022_2026": {
+          "n_dates": 1140,
+          "mean_stocks_per_day": 580.0,
+          "ic_mean": 0.0389,
+          "ic_se_hac": 0.00691,
+          "top20_prec": 0.24919,
+          "bot20_prec": 0.21907,
+          "top20_auc": 0.53652,
+          "bot20_auc": 0.50342,
+          "spread_demeaned": 0.006449,
+          "spread_demeaned_se_hac": 0.001262,
+          "spread_raw": 0.00653,
+          "spread_raw_se_hac": 0.001303
+        },
+        "dev_2022_2024": {
+          "n_dates": 503,
+          "mean_stocks_per_day": 576.2,
+          "ic_mean": 0.03577,
+          "ic_se_hac": 0.00859,
+          "top20_prec": 0.24468,
+          "bot20_prec": 0.2208,
+          "top20_auc": 0.53163,
+          "bot20_auc": 0.50416,
+          "spread_demeaned": 0.00499,
+          "spread_demeaned_se_hac": 0.001455,
+          "spread_raw": 0.005032,
+          "spread_raw_se_hac": 0.001519
+        },
+        "heldout_2023_2025_2026": {
+          "n_dates": 637,
+          "mean_stocks_per_day": 583.0,
+          "ic_mean": 0.04138,
+          "ic_se_hac": 0.0102,
+          "top20_prec": 0.25276,
+          "bot20_prec": 0.2177,
+          "top20_auc": 0.54038,
+          "bot20_auc": 0.50284,
+          "spread_demeaned": 0.007601,
+          "spread_demeaned_se_hac": 0.001916,
+          "spread_raw": 0.007713,
+          "spread_raw_se_hac": 0.001966
+        }
+      },
+      "by_fold": {
+        "F22": {
+          "n_dates": 251,
+          "mean_stocks_per_day": 569.6,
+          "ic_mean": 0.03406,
+          "ic_se_hac": 0.01524,
+          "top20_prec": 0.24271,
+          "bot20_prec": 0.22395,
+          "top20_auc": 0.52942,
+          "bot20_auc": 0.50564,
+          "spread_demeaned": 0.004688,
+          "spread_demeaned_se_hac": 0.002543,
+          "spread_raw": 0.004755,
+          "spread_raw_se_hac": 0.002608
+        },
+        "F23": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 577.1,
+          "ic_mean": 0.03239,
+          "ic_se_hac": 0.01502,
+          "top20_prec": 0.25313,
+          "bot20_prec": 0.20505,
+          "top20_auc": 0.54264,
+          "bot20_auc": 0.4915,
+          "spread_demeaned": 0.005465,
+          "spread_demeaned_se_hac": 0.002406,
+          "spread_raw": 0.006052,
+          "spread_raw_se_hac": 0.002527
+        },
+        "F24": {
+          "n_dates": 252,
+          "mean_stocks_per_day": 582.7,
+          "ic_mean": 0.03748,
+          "ic_se_hac": 0.00736,
+          "top20_prec": 0.24664,
+          "bot20_prec": 0.21765,
+          "top20_auc": 0.53382,
+          "bot20_auc": 0.50268,
+          "spread_demeaned": 0.005291,
+          "spread_demeaned_se_hac": 0.001318,
+          "spread_raw": 0.005307,
+          "spread_raw_se_hac": 0.001458
+        },
+        "F25": {
+          "n_dates": 250,
+          "mean_stocks_per_day": 586.6,
+          "ic_mean": 0.04653,
+          "ic_se_hac": 0.01744,
+          "top20_prec": 0.25365,
+          "bot20_prec": 0.22094,
+          "top20_auc": 0.53926,
+          "bot20_auc": 0.50925,
+          "spread_demeaned": 0.008933,
+          "spread_demeaned_se_hac": 0.003086,
+          "spread_raw": 0.008893,
+          "spread_raw_se_hac": 0.003117
+        },
+        "F26": {
+          "n_dates": 137,
+          "mean_stocks_per_day": 586.9,
+          "ic_mean": 0.04837,
+          "ic_se_hac": 0.02136,
+          "top20_prec": 0.25046,
+          "bot20_prec": 0.23488,
+          "top20_auc": 0.53831,
+          "bot20_auc": 0.51185,
+          "spread_demeaned": 0.009067,
+          "spread_demeaned_se_hac": 0.005162,
+          "spread_raw": 0.00859,
+          "spread_raw_se_hac": 0.005349
+        }
+      },
+      "seed_dispersion": {}
+    }
+  }
+}
